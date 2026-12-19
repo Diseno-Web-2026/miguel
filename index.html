@@ -5,13 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Miguel Almaguer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
   <header id="inicio">
     <h1>Miguel Almaguer</h1>
-    <p>Ingeniero en Sistemas Computacionales. Desarrollo sistemas para la Unidad Administrativa Municipal: sitios para la gente y aplicaciones internas para el Ayuntamiento.</p>
+    <p>Ingeniero en Sistemas Computacionales. Desarrollo sistemas para la Unidad Administrativa Municipal: sitios para
+      la gente y aplicaciones internas para el Ayuntamiento.</p>
     <nav>
       <a href="#inicio">Inicio</a>
       <a href="#proyectos">Proyectos</a>
@@ -25,23 +31,26 @@
       <h2>Proyectos</h2>
       <p>Algunos sistemas en los que he trabajado.</p>
 
-      <article>
-        <img src="imagenes/predial.jpg" alt="Captura del sitio de pago del predial">
+      <div class="cuadricula">
+      <article class="tarjeta">
+        <img src="imagenes/predial.jpg" title="Captura del sitio de pago del predial">
         <h3>Pago del predial</h3>
         <p>Sitio para pagar el predial en línea. Lo hice junto con un compañero.</p>
       </article>
 
-      <article>
+      <article class="tarjeta">
         <img src="imagenes/pda.jpg" alt="Captura de las aplicaciones del Ayuntamiento">
         <h3>Apps del Ayuntamiento</h3>
         <p>Aplicaciones internas para la Secretaría del Ayuntamiento.</p>
       </article>
 
-      <article>
+      <article class="tarjeta">
         <img src="imagenes/luces.jpg" alt="Captura del sitio de luces navideñas">
         <h3>Luces navideñas</h3>
         <p>Sitio con catálogo de luces y cotización por WhatsApp.</p>
       </article>
+      </div>
+
     </section>
 
     <section id="contacto">
@@ -58,7 +67,7 @@
         <label for="mensaje">Mensaje</label>
         <textarea id="mensaje" name="mensaje" rows="4"></textarea>
 
-        <button type="submit">Enviar</button>
+        <button type="submit" class="boton">Enviar</button>
       </form>
     </section>
 
