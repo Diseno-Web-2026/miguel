@@ -88,7 +88,7 @@ input, textarea {
 /* ===== Grid ===== */
 .cuadricula {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 32px;
 }
 
@@ -98,4 +98,11 @@ input, textarea {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 4px;
+}
+
+/* ===== Computadora: de 768px en adelante ===== */
+@media (min-width: 768px) {
+  .cuadricula {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
